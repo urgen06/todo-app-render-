@@ -13,7 +13,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-client = MongoClient(os.environ.get("MONGODB_URL"))
+client = MongoClient("mongodb+srv://urgenmunikar_db_user:1bwsett2Xuz1MspE@cluster0.pavcqav.mongodb.net/todos?appName=Cluster0")
 db = client.todos
 
 @app.get("/todos")
